@@ -1,0 +1,79 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('back.webp');
+        background-size: repeat;
+        
+    }
+    
+    img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  margin-top: 1rem;
+}
+    header {
+      background-color: rgb(8, 8, 8);
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+      
+    }
+ 
+    nav {
+  background-color: rgb(8, 8, 8);
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+    }
+    section {
+        background: white;
+      padding: 2rem;
+      max-width: 900px;
+      margin:2rem auto;
+      text-align: justify; 
+    }
+    h2 {
+      color: #333;
+    }
+    .project {
+      
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      text-align: justify; 
+     
+    }
+    .education {
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      text-align: justify; 
+    }
+    footer {
+     background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    
+html {
+  scroll-behavior: smooth;
+}
+html, body {
+  height: 100%;
+  overflow-y: auto;
+}
